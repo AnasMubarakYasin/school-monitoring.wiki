@@ -1,3 +1,4 @@
 Welcome to the school-monitoring wiki!
-# navigation
+### navigation
 - [specification](https://github.com/AnasMubarakYasin/school-monitoring/wiki/Specification)
+- [guide](https://github.com/AnasMubarakYasin/school-monitoring/wiki/Guide)
